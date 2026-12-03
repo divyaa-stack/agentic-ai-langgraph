@@ -1,0 +1,4 @@
+langgraph>=0.2
+langchain-core>=0.3
+langchain-openai>=0.2   # used when OPENAI_API_KEY is set
+pytest>=8.0
